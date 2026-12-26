@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Galaxy Watch Contact</string>
+    <string name="camera_a11y_desc">接收三星手表原生相机控制器指令并操控小米相机拍照、切摄与变焦</string>
+</resources>

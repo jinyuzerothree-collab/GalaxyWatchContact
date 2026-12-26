@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- WearEars (MIT) 驱动层所需字符串，见 com/hdz/wearcontrol/NOTICE -->
+<resources>
+    <string name="status_bt_off">蓝牙未打开</string>
+    <string name="status_connected">已连接</string>
+    <string name="status_connecting">连接中…</string>
+    <string name="status_idle">未连接</string>
+    <string name="status_mode_failed">切换失败，点按重试</string>
+    <string name="status_no_device">没找到耳机</string>
+    <string name="status_no_perm">需要蓝牙权限</string>
+    <string name="status_refresh_timeout">刷新超时</string>
+    <string name="sub_bt_off_action">从屏幕顶部下划打开</string>
+    <string name="sub_no_device_action">在手表设置里配对</string>
+    <string name="sub_no_perm_action">点一下授权</string>
+    <string name="sub_reconnect_paused">自动重连已暂停</string>
+    <string name="tile_connection_unknown">连接待确认</string>
+    <string name="tile_default_name">TWS 耳机</string>
+    <string name="tile_last_seen">上一次连接 %1$s</string>
+    <string name="tile_switching">切换中</string>
+</resources>

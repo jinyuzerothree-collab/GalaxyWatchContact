@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="xposed_scope">
+        <item>android</item>
+        <item>com.samsung.android.watch.budscontroller</item>
+        <item>com.samsung.android.watch.batterytile</item>
+        <item>com.google.android.apps.wearable.settings</item>
+        <item>com.samsung.android.wearable.sysui</item>
+        <item>com.google.android.apps.wearable.systemui</item>
+        <item>com.android.settings</item>
+        <item>com.android.systemui</item>
+        <item>com.samsung.android.watch.cameracontroller</item>
+        <item>com.xiaomi.wear.camera</item>
+        <item>com.google.android.apps.messaging</item>
+        <item>com.samsung.android.app.routines</item>
+        <item>com.samsung.android.watch.weather</item>
+        <item>com.samsung.android.wear.shealth</item>
+        <item>com.samsung.android.shealthmonitor</item>
+        <item>com.samsung.android.bixby.agent</item>
+        <item>com.samsung.android.incallui</item>
+        <item>com.samsung.android.dialer</item>
+        <item>com.samsung.android.wear.srad</item>
+        <item>com.android.phone</item>
+        <item>com.samsung.android.batterysavingsettings</item>
+        <item>com.samsung.android.app.sreminder</item>
+        <item>dev.watchcontact.watch</item>
+    </string-array>
+</resources>

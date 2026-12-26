@@ -1,0 +1,26 @@
+# Build & IDE
+.gradle/
+.idea/
+.kotlin/
+build/
+*/build/
+dist/
+*.iml
+*.hprof
+hs_err_pid*.log
+replay_pid*.log
+
+# Local environment & signing secrets
+local.properties
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+.env
+.env.*
+
+# OS & Temp
+.DS_Store
+Thumbs.db
+tmp/
